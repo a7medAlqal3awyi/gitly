@@ -1,0 +1,17 @@
+import 'package:dartz/dartz.dart';
+import 'package:giftly/core/base_use_case/base_use_case.dart';
+import 'package:giftly/core/error/failure.dart';
+
+import '../../../authentication/domain/entites/user_data_entity.dart';
+import '../baserepository/profile_base_repository.dart';
+
+
+class UpdateUserUseCase extends BaseUseCase<UserDataEntity,Map<String,dynamic>>{
+  ProfileBaseRepository profileBaseRepository;
+  UpdateUserUseCase (this.profileBaseRepository);
+  @override
+  Future<Either<Failure, UserDataEntity>> call(Map<String, dynamic> parameters)async {
+    return await profileBaseRepository.updateUser(parameters);
+  }
+
+}

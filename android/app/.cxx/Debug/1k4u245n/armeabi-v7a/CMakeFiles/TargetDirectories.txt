@@ -1,0 +1,2 @@
+C:/Users/iamasd/Downloads/giftly-main/giftly-main/android/app/.cxx/Debug/1k4u245n/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/iamasd/Downloads/giftly-main/giftly-main/android/app/.cxx/Debug/1k4u245n/armeabi-v7a/CMakeFiles/rebuild_cache.dir
